@@ -1,7 +1,10 @@
 {
   "Enable": true,
-  "DRAG BUTTON": false,
+  "DRAG BUTTON": true,
   "BODY BUTTON": true,
+  "BYPASS BUTTON": true,
+  "UPDATE BUTTON": true,
+  "BYPASS BUTTON": true,
   "version": "2.5",
   "bannedHWIDs": 
   [
